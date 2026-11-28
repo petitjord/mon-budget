@@ -299,6 +299,8 @@ html[data-skin="premium"] .in-t:focus{background:var(--surface2)}
 html[data-skin="premium"] .chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
 html[data-skin="premium"] .mini{box-shadow:var(--shadow)}
 
+.jp-sig{text-align:center;margin:26px 0 4px;font:500 10px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:.06em;opacity:.42;font-style:normal;text-transform:none}
+.jp-sig b{display:block;font-weight:800;font-size:11px;letter-spacing:.32em;text-transform:uppercase}
 </style>
 </head><body>
 <div class="app" id="app">
@@ -871,7 +873,7 @@ function openSettings(){
   h+='<label class="f" for="imp">Importer des données</label><textarea class="in-t" id="imp" rows="4" placeholder="Colle ici le texte de ta sauvegarde" style="font-family:var(--f-num);font-size:12px"></textarea>';
   h+='<div class="fill"><button class="btn small" data-act="import">Importer</button><label class="btn ghost small" style="margin:0;text-align:center;flex:1" for="impf">Choisir un fichier</label><input type="file" id="impf" accept=".json,application/json,text/plain" hidden></div>';
   h+='<p class="muted" style="font-size:12px;margin:8px 0 0">Importer remplace toutes les données actuelles.</p>';
-  h+='<div class="btns" id="rstwrap"><button class="btn danger" data-act="rstask">Tout effacer</button></div><div class="btns"><button class="btn ghost" data-act="close">Fermer</button></div>';
+  h+='<div class="btns" id="rstwrap"><button class="btn danger" data-act="rstask">Tout effacer</button></div><div class="btns"><button class="btn ghost" data-act="close">Fermer</button></div><p class="jp-sig"><b>Budget</b>v1.4 — Developed by J.P</p>';
   openSheet(h);
 }
 function doExport(){
